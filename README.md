@@ -1,9 +1,9 @@
 ## Hi there 👋
 # Muhammad Ibrahim
 
-Forward Deployed Engineer | Founder, TryVtri
+Founder & CEO, TryVtri | Forward Deployed Engineer
 
-Islamabad, Pakistan | Open to remote roles / on-site roles as well 
+Islamabad, Pakistan | Open to remote and on-site roles
 
 ---
 
@@ -11,16 +11,20 @@ Islamabad, Pakistan | Open to remote roles / on-site roles as well
 
 I take products from concept to live production. I own the full lifecycle: architecture, frontend, backend, AI integration and deployment. I hold a B.Sc. in Computer Science from National Skills University, Islamabad.
 
-## Current Work
+## My Product
 
-### TryVtri
+### [TryVtri](https://fit.tryvtri.com/) — Virtual Try-On for Shopify
 
-Founder and sole engineer of TryVtri, a SaaS platform running live on Shopify with a 5-star rating and active merchants. The product began as my Final Year Project and is now in production use.
+⭐ **Rated 5.0 / 5 on the Shopify App Store**
+
+TryVtri is a virtual try-on plugin that lets shoppers see products on themselves before they buy. It runs live on Shopify with active merchants. I am the Founder, CEO and sole engineer. The product began as my Final Year Project and is now in production use.
 
 - Designed the system architecture and built the product end to end
-- Implemented the React.js frontend and Python backend
+- Built the React.js frontend and Python backend
 - Integrated AI capabilities into the core product
 - Own deployment, maintenance and ongoing improvement
+
+🔗 **Live product:** https://fit.tryvtri.com/
 
 ## Technical Stack
 
@@ -34,6 +38,6 @@ Founder and sole engineer of TryVtri, a SaaS platform running live on Shopify wi
 | Tooling | Git, GitHub |
 
 ## Contact
-- LinkedIn: https://linkedin.com/in/muhammad-ibrahim-3950b6259
 
-  
+- 🌐 TryVtri: https://fit.tryvtri.com/
+- 💼 LinkedIn: https://linkedin.com/in/muhammad-ibrahim-3950b6259
