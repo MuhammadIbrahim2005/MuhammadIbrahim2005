@@ -1,4 +1,4 @@
-## Hi there 👋
+## Hi there
 # Muhammad Ibrahim
 
 Founder & CEO, TryVtri | Forward Deployed Engineer
@@ -13,18 +13,18 @@ I take products from concept to live production. I own the full lifecycle: archi
 
 ## My Product
 
-### [TryVtri](https://fit.tryvtri.com/) — Virtual Try-On for Shopify
-
-⭐ **Rated 5.0 / 5 on the Shopify App Store**
-
-TryVtri is a virtual try-on plugin that lets shoppers see products on themselves before they buy. It runs live on Shopify with active merchants. I am the Founder, CEO and sole engineer. The product began as my Final Year Project and is now in production use.
-
-- Designed the system architecture and built the product end to end
-- Built the React.js frontend and Python backend
-- Integrated AI capabilities into the core product
-- Own deployment, maintenance and ongoing improvement
-
-🔗 **Live product:** https://fit.tryvtri.com/
+| Area | Details |
+| --- | --- |
+| Product | [TryVtri](https://fit.tryvtri.com/) - Virtual Try-On for Shopify |
+| Rating | 5.0 / 5 on the Shopify App Store |
+| Overview | A virtual try-on plugin that lets shoppers see products on themselves before they buy |
+| Status | Live on Shopify with active merchants, in production use |
+| Role | Founder, CEO and sole engineer |
+| Origin | Began as my Final Year Project |
+| Architecture | Designed the system architecture and built the product end to end |
+| Development | Built the React.js frontend and Python backend, and integrated AI capabilities into the core product |
+| Operations | Own deployment, maintenance and ongoing improvement |
+| Live Product | https://fit.tryvtri.com/ |
 
 ## Technical Stack
 
@@ -39,5 +39,7 @@ TryVtri is a virtual try-on plugin that lets shoppers see products on themselves
 
 ## Contact
 
-- 🌐 TryVtri: https://fit.tryvtri.com/
-- 💼 LinkedIn: https://linkedin.com/in/muhammad-ibrahim-3950b6259
+| Platform | Link |
+| --- | --- |
+| TryVtri | https://fit.tryvtri.com/ |
+| LinkedIn | https://linkedin.com/in/muhammad-ibrahim-3950b6259 |
