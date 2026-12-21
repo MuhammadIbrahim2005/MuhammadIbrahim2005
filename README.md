@@ -19,11 +19,8 @@ I take products from concept to live production. I own the full lifecycle: archi
 | Rating | 5.0 / 5 on the Shopify App Store |
 | Overview | A virtual try-on plugin that lets shoppers see products on themselves before they buy |
 | Status | Live on Shopify with active merchants, in production use |
-| Role | Founder, CEO and sole engineer |
+| Role | Founder, CEO and solo engineer |
 | Origin | Began as my Final Year Project |
-| Architecture | Designed the system architecture and built the product end to end |
-| Development | Built the React.js frontend and Python backend, and integrated AI capabilities into the core product |
-| Operations | Own deployment, maintenance and ongoing improvement |
 | Live Product | https://fit.tryvtri.com/ |
 
 ## Technical Stack
