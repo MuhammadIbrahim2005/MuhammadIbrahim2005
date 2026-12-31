@@ -5,7 +5,6 @@ Founder & CEO, TryVtri | Forward Deployed Engineer
 
 Islamabad, Pakistan | Open to remote and on-site roles
 
-## GitHub Activity
 ---
 
 ## Profile
